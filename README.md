@@ -64,7 +64,7 @@ what issue #13 Option A proposes to remove.
   | setup-dist (done) | 3 |
   | user-sysmaint-split | 2 |
   | uwt | 1 |
-  | **total** | **~103 across 10 packages** |
+  | **total** | **~103 across 9 packages** |
 
 - Benign for the final booted image: at boot privleapd re-parses conf.d, by which point all
   accounts exist and the reload succeeds. The window of absent config is the build and any live,
